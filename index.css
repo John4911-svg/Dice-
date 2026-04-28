@@ -1,0 +1,136 @@
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+
+#game2Container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+
+h1 {
+    color: #2d3436;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.5rem, 5vw, 2.2rem); 
+    letter-spacing: -1px;
+}
+
+#diceInput {
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    width: 70px;
+    font-size: 18px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+#diceInput:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+
+#rollBtn {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 40px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%; 
+    max-width: 200px;
+    box-shadow: 0 4px 6px rgba(79, 70, 229, 0.2);
+    transition: all 0.2s ease;
+}
+
+#rollBtn:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(79, 70, 229, 0.3);
+}
+
+
+#imgDisplay {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 2rem 0;
+}
+
+
+#imgDisplay div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 1 calc(33% - 20px); 
+    min-width: 80px;
+}
+
+img {
+    width: 100%;
+    max-width: 80px;
+    height: auto;
+    aspect-ratio: 1/1;
+    border-radius: 16px;
+    background: white;
+    padding: 5px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+strong {
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+
+#scoreDiceDisplay h2 {
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    color: #1e293b;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px dashed #e2e8f0;
+}
+
+
+@media (max-width: 480px) {
+    #game2Container {
+        padding: 1.5rem;
+    }
+    
+    #imgDisplay div {
+        flex: 0 1 calc(45% - 15px); 
+    }
+}
